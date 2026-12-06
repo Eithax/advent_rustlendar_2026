@@ -30,5 +30,5 @@ pub fn run(){
 
     println!("Resolviendo el reto del día 1...");
     println!("La respuesta de la parte 1 es {}", a*b*c);
-    println!("La respuesta de la parte 2 es {}", result);
+    println!("La respuesta de la parte 2 es {}\n", result);
 }
